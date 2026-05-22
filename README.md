@@ -46,9 +46,9 @@ Subscription management system with roles & transactions.
 ---
 
 ## 📫 Contact
-- Email: your-email@gmail.com
-- LinkedIn: https://linkedin.com/in/your-profile
-- GitHub: https://github.com/your-username
+- Email: oumaimaoueldelalia@gmail.com
+- LinkedIn:[ https://linkedin.com/in/your-profile](https://www.linkedin.com/in/oumaima-oueldelalia-202762300/)
+- GitHub:[ https://github.com/your-username](https://github.com/ouma-cmd)
 
 ---
 
